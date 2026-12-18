@@ -1,11 +1,13 @@
-### Hi, I'm Riley
+## Hi, I'm Riley Understiller
 
-An Information Technology undergrad learning and building cybersecurity tools. I mainly like to learn by building projects, giving me the ability to tinker around and learn hands-on.
+I'm an Information Technology student in Arizona focused on cybersecurity. I learn best by building things, testing them, and figuring out what went wrong. I'm looking for a **Summer 2027 internship** in cybersecurity, IT automation, or software engineering.
 
-Right now I'm working on an isolated home lab where I harden a Linux server, scan it for vulnerabilities, then watch for and respond to attacks with a SIEM.
+### Featured projects
 
-- **Building:** Linux hardening, vulnerability assessment, SIEM detection, automated response
-- **Tools:** Ansible, Rocky & Kali Linux, Wazuh, Nessus, firewalld, fail2ban, SELinux, auditd, Git
-- **Studying for:** Information Technology (BS), focused on cybersecurity.
+- **[Northstar Mission Academy](https://github.com/understillerr/Northstar-Mission-Academy)** — I built a free cybersecurity course that runs offline as a Windows desktop app or in a browser. Its 32 modules combine 264 lessons with hands-on labs and capstone projects.
+- **[Rocky Linux Hardening with Ansible](https://github.com/understillerr/rocky-hardening-ansible)** — I hardened a Rocky Linux 10 server by hand, then turned those steps into a reusable playbook that applies updates, restricts SSH access, and configures the firewall.
+- **[Security Lab Portfolio](https://github.com/understillerr/security-lab-portfolio)** — I'm documenting how I test security controls in an isolated VirtualBox lab. I use Nessus to check for vulnerabilities and Wazuh to monitor security events.
 
-**Main project:** [Linux Hardening, Vulnerability Assessment & Detection Lab](https://github.com/understillerr/rocky-hardening-ansible)
+### Beyond the lab
+
+I also build desktop applications in Java. For a recent class project, I used Java Swing to build a bank account manager, with a focus on validating user input and keeping account logic separate from the interface.
